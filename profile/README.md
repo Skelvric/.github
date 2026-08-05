@@ -39,7 +39,7 @@ Have a question, proposal, or feedback? We'd love to hear from you.
 
 ---
 
-### 💖 Support Our Work
+#### 💖 Support Our Work
 
 If you find our open-source tools and projects valuable, consider supporting our development through **[GitHub Sponsors](https://github.com/sponsors/Skelvric)**.
 
