@@ -43,6 +43,8 @@ Have a question, proposal, or feedback? We'd love to hear from you.
 
 If you find our open-source tools and projects valuable, consider supporting our development through **[GitHub Sponsors](https://github.com/sponsors/Skelvric)**.
 
+---
+
 <p align="center">
   <sub>Built with care by <b>Skelvric</b>.</sub>
 </p>
